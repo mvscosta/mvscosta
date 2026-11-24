@@ -18,3 +18,10 @@
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=mvscosta&show_icons=true&locale=en&layout=compact" alt="mvscosta" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mvscosta&" alt="mvscosta" /></p>
+
+<a href="https://certdirectory.io/profile/marcus-vinicius-silva-costa?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/marcus-vinicius-silva-costa.svg?style=card&theme=dark">
+    <img alt="Marcus Vinícius Silva Costa on CertDirectory" src="https://certdirectory.io/badge/marcus-vinicius-silva-costa.svg?style=card">
+  </picture>
+</a>
